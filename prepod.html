@@ -1,0 +1,217 @@
+```html
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Психология</title>
+    <link rel="stylesheet" href="	https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css">
+
+    <link rel="stylesheet" href="assets/style/style.css">
+</head>
+<body>
+   <header>
+    <div class="top-bar">
+        <a class="logo" href="index.html">Психология</a>
+
+        <nav class="header-menu">
+            <a class="colors" href="index.html">ГЛАВНАЯ</a>
+            <a class="colors" href="tests.html">ТЕСТЫ</a>
+            <a class="colors" href="index.html#articles">СТАТЬИ</a>
+            <a class="colors" href="prepod.html">О ПРЕПОДАВАТЕЛЕ</a>
+        </nav>
+    </div>
+     <div class="content">
+        <div class="header-text">
+            <h1>Внутренняя гармония начинается с бережного отношения к себе к этой фразе</h1>
+            <p>
+               Здесь начинается знакомство с собой. Пространство, где можно остановиться, услышать свои мысли, понять эмоции и найти новые смыслы.
+            </p>
+        </div>
+
+        <div class="header-image">
+            <img src="assets/img/7d3cf084795f6ab165c881ecd73fed61.png" alt="Иллюстрация">
+        </div>
+    </div>
+</header>
+
+      <main>
+        <section class="teacher-profile">
+            <div class="profile-container">
+                
+                <div class="profile-image">
+                    <img src="assets/img/i.webp" alt="Косова Анна Петровна">
+                </div>
+
+                <div class="profile-info">
+            
+                    <h2>Косова Анна Петровна</h2>
+               
+                    <p>
+                        Окончила Чувашский государственный педагогический университет им. И. Я. Яковлева по специальности «Психология и социальная педагогика».
+                    </p>
+                    <p>
+                        Является заведующей отделением информационных систем и технологий в Чувашском педагогическом колледже им. Н. В. Никольского. Открыта для всех студентов — обратиться за психологической поддержкой может каждый, независимо от отделения и учебного корпуса.
+                    </p>
+                </div>
+
+            </div>
+        </section>
+
+        <section class="teacher-gallery">
+            <div class="gallery-container">
+                 <div class="contacts-heading">
+                    <h2 class="articles-heading">Контактные данные</h2>
+                </div>
+
+                <div class="row">
+                    <div class="col-3">
+                        <div class="gallery-card" data-bs-toggle="modal" data-bs-target="#imageModal" onclick="openGalleryModal(this)">
+                            <img src="assets/img/out_cc7090c9-0f26-4293-8a37-e5a22ba6c934.png" class="img-fluid" alt="Диплом о высшем образовании">
+                            <div class="gallery-card-body">
+                                <h3>Диплом</h3>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-3">
+                        <div class="gallery-card" data-bs-toggle="modal" data-bs-target="#imageModal" onclick="openGalleryModal(this)">
+                            <img src="assets/img/b16a1467-4580-424e-804d-8a3e97ac60d4.jpg" class="img-fluid" alt="Повышение квалификации">
+                            <div class="gallery-card-body">
+                                <h3>Повышение квалификации</h3>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-3">
+                        <div class="gallery-card" data-bs-toggle="modal" data-bs-target="#imageModal" onclick="openGalleryModal(this)">
+                            <img src="assets/img/2babc7e9-8c19-457d-93bc-e8f8668e5250.jpg" class="img-fluid" alt="Тренинг со студентами">
+                            <div class="gallery-card-body">
+                                <h3>Сертификат</h3>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-3">
+                        <div class="gallery-card" data-bs-toggle="modal" data-bs-target="#imageModal" onclick="openGalleryModal(this)">
+                            <img src="assets/img/1065e135-b8f2-4fd5-86eb-1386de745481.jpg" class="img-fluid" alt="Кабинет 210">
+                            <div class="gallery-card-body">
+                                <h3>Сертификат</h3>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="contacts-section" id="contacts">
+            <div class="contacts-container">
+                
+                <div class="contacts-heading">
+                    <h2 class="articles-heading">Контактные данные</h2>
+                </div>
+
+                <div class="contacts-grid">
+                    
+                    <div class="contact-card">
+                        <h3>Психологическая помощь в колледже</h3>
+                        <p>Чувашский педагогический колледж им. Н. В. Никольского, 1-й корпус (ул. Декабристов, 17)</p>
+                        <span class="contact-badge">Кабинет 210</span>
+                    </div>
+                    <div class="contact-card">
+                        <h3>Номер телефона</h3>
+                        
+                        <p>Звонки по будням с 10:00 до 19:00. В выходные дни с 13:00 до 17:00</p>
+                        <a href="tel:+79000000000" class="contact">+7 (900) 000-00-00</a>
+                    </div>
+
+                    <div class="contact-card">
+                        <h3>MAX и ВКонтакте</h3>
+                        <p>Быстрая связь в мессенджере, личная страница и полезные заметки</p>
+                        <div class="contact-links-group">
+                            <a href="#" target="_blank" class="contact-link">Написать в MAX</a>
+                            <a href="https://vk.com" target="_blank" class="contact-link">ВКонтакте</a>
+                        </div>
+                    </div>
+
+                    <div class="contact-card">
+                        <h3>Электронная почта</h3>
+                        <p>Для развёрнутых вопросов и сотрудничества</p>
+                        <a href="mailto:anna.kosova@example.ru" class="contact-link">anna.kosova@example.ru</a>
+                    </div>
+
+             
+                </div>
+
+            </div>
+        </section>
+    </main>
+
+    <div class="modal fade" id="imageModal" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered modal-lg">
+            <div class="modal-content custom-photo-modal">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="modalPhotoTitle">Просмотр</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Закрыть"></button>
+                </div>
+                <div class="modal-body text-center">
+                    <img id="modalPhotoImg" src="" class="img-fluid" alt="">
+                </div>
+            </div>
+        </div>
+    </div>
+
+  
+    <footer class="site-footer">
+        <div class="footer-container">
+            <div class="footer-top">
+                <a href="index.html" class="footer-logo">Психология</a>
+                <nav class="footer-menu">
+                   <a class="colors" href="index.html">ГЛАВНАЯ</a>
+            <a class="colors" href="tests.html">ТЕСТЫ</a>
+            <a class="colors" href="index.html#articles">СТАТЬИ</a>
+            <a class="colors" href="prepod.html">О ПРЕПОДАВАТЕЛЕ</a>
+                </nav>
+            </div>
+            <hr class="footer-divider">
+            <div class="footer-bottom">
+                <p>© 2026 Психология. Все права защищены.</p>
+                <p>Бережная забота о себе и своём внутреннем мире</p>
+            </div>
+        </div>
+    </footer>
+
+    <div class="modal fade" id="imageModal" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered modal-lg">
+            <div class="modal-content custom-photo-modal">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="modalPhotoTitle">Просмотр</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Закрыть"></button>
+                </div>
+                <div class="modal-body text-center">
+                    <img id="modalPhotoImg" src="" class="img-fluid" alt="">
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js" integrity="sha384-geWF76RCwLtnZ8qwWowPQNguL3RmwHVBC9FhGdlKrxdiJJigb/j/68SIy3Te4Bkz" crossorigin="anonymous"></script>
+
+    <script>
+        function openGalleryModal(cardElement) {
+            const img = cardElement.querySelector('img');
+            const title = cardElement.querySelector('h3');
+
+            const modalImg = document.getElementById('modalPhotoImg');
+            const modalTitle = document.getElementById('modalPhotoTitle');
+
+            if (img && modalImg) {
+                modalImg.src = img.src;
+                modalImg.alt = img.alt;
+            }
+
+            if (title && modalTitle) {
+                modalTitle.textContent = title.textContent;
+            }
+        }
+    </script>
+
+</body>
+</html>
